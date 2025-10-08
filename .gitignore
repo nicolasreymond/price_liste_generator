@@ -1,0 +1,49 @@
+# Générateur de Liste de Prix - .gitignore
+
+# Données sensibles
+*.xlsx
+*.xls
+data/*.xlsx
+data/*.xls
+
+# PDF générés
+*.pdf
+output/*.pdf
+
+# Configuration locale
+config/config.env
+
+# Logs et temporaires
+logs/
+*.log
+*.tmp
+*.bak
+*~
+
+# Sauvegardes
+backup/*.tar.gz
+backup/*_backup_*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Système
+.DS_Store
+Thumbs.db
+.directory
+
+# Éditeurs
+.vscode/
+*.swp
+*.swo
+
+# Logo spécifique
+assets/logo.png
+
+# Garder les exemples
+!config/config.env.example
+!assets/logo_placeholder.png
